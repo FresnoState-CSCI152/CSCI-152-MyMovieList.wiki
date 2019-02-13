@@ -159,6 +159,36 @@ Description: User can post their own posts on the message board for other users 
 Rationale: So that the user can communicate and discuss movie recommendations with friends and other users.\
 Dependencies: FR2, FR7
 
+#### 3.1.09 Functional Requirement 9
+
+ID: FR9\
+Title: Edit Message Board Posts\
+Description: User can edit any post they’ve made on message boards and delete entries. Message board will indicate an edited or deleted post, so as not to break flow of conversation.\
+Rationale: To give users more freedom over content they post on community boards.\
+Dependencies: FR2, FR7, FR8
+
+#### 3.1.10 Functional Requirement 10
+ID: FR10\
+Title: User to User Message Board Functionality\
+Description: As users interact on the message board, users can view the home pages of other users through the message board icon. Additionally, users can friend each other from interacting with icons on the message board.\
+Rationale: Encourage more user interaction and sharing of movie reviews.\
+Dependencies: FR2, FR7, FR8
+
+#### 3.1.11 Functional Requirement 11
+ID: FR11\
+Title: Message Board Favorite Posts\
+Description: Users will be able to mark board discussions with a favorite, or ‘star’, indicating a recommended board discussion. Threads that are ‘star’d will have an indicator showing the number of stars given by other users, showing that the thread is liked by other users.\
+Rationale: Encourage interaction in active threads.\
+Dependencies: FR2, FR7, FR8
+
+#### 3.1.12 Functional Requirement 12
+
+ID: FR12\
+Title: Review Filters\
+Description: When viewing reviewed lists from home page or friends’ page the user will be able to sort review lists by their genre (action, drama, comedy, etc.). Additional filters will include actors and MPAA ratings.\
+Rationale: To make it easier for users to find movie types they are interested in.\
+Dependencies: FR 5
+
 ### 3.2 Tools and Languages
 
 * HTML5 + CSS3
