@@ -198,21 +198,21 @@ Rationale: To give users the chance to elaborate on their scores, edit spelling 
 Dependencies: FR2, FR5
 
 #### 3.1.14 Functional Requirement 14
-
+ID: FR14\
 Title: Profile Customization \
 Description: Users can include different user icons, message board quotes, home page banner, and information information such as their date of birth and location (city, country). Users can also have privacy settings limiting who can view their profile information, as well as limit the number of recommended movies they can receive.\
 Rationale: To give users more control over their private information and the ability to customize their home page.\
 Dependencies: FR1, FR2
 
 #### 3.1.15 Functional Requirement 15
-
+ID: FR15\
 Title: Recommended Movie Notification\
 Description: When a user receives a recommendation from a friended user, there will appear a notification on the home page indicating that a new movie has been recommended. The user and movie will be highlighted for the user.\
 Rationale: To encourage users to view and review movies that are being recommended to them.\
 Dependencies: FR6
 
 #### 3.1.16 Functional Requirement 16
-
+ID: FR16\
 Title: Notification that New Review has been Added\
 Description: After a user has recommended a movie to a friend, once that friend has reviewed and scored that movie, a notification will arrive to the user indicated that the friended user has reviewed the movie. User will be given the review score and a link to the review.\
 Rationale: To notify users when their recommendations are being reviewed. To encourage future recommendations between users.\
