@@ -156,14 +156,14 @@ Dependencies: FR2
 ID: FR8\
 Title: Post in message boards\
 Description: User can post their own posts on the message board for other users to see.\
-Rationale: So that the user can communicate and discuss movie recommendations with friends and other users.\
+Rationale: So that the user can communicate and discuss movie recommendations with friends and other users. This will include a WYSIWYG editor.\
 Dependencies: FR2, FR7
 
 #### 3.1.09 Functional Requirement 9
 
 ID: FR9\
 Title: Edit Message Board Posts\
-Description: User can edit any post they’ve made on message boards and delete entries. Message board will indicate an edited or deleted post, so as not to break flow of conversation.\
+Description: User can edit any post they’ve made on message boards and delete entries. Message board will indicate an edited or deleted post, so as not to break flow of conversation. This will include a WYSIWYG editor.\
 Rationale: To give users more freedom over content they post on community boards.\
 Dependencies: FR2, FR7, FR8
 
@@ -176,8 +176,8 @@ Dependencies: FR2, FR7, FR8
 
 #### 3.1.11 Functional Requirement 11
 ID: FR11\
-Title: Message Board Favorite Posts\
-Description: Users will be able to mark board discussions with a favorite, or ‘star’, indicating a recommended board discussion. Threads that are ‘star’d will have an indicator showing the number of stars given by other users, showing that the thread is liked by other users.\
+Title: Message Board Favoriting, Post Upvoting/Downvoting\
+Description: Users will be able to mark threads in discussion boards with a favorite, or ‘star’, indicating a recommended thread. Threads that are ‘star’d will have an indicator showing the number of stars given by other users, showing that the thread is liked by other users. User will also be able to upvote or downvote individual posts within a board discussion.\
 Rationale: Encourage interaction in active threads.\
 Dependencies: FR2, FR7, FR8
 
@@ -216,7 +216,21 @@ ID: FR16\
 Title: Notification that New Review has been Added\
 Description: After a user has recommended a movie to a friend, once that friend has reviewed and scored that movie, a notification will arrive to the user indicated that the friended user has reviewed the movie. User will be given the review score and a link to the review.\
 Rationale: To notify users when their recommendations are being reviewed. To encourage future recommendations between users.\
-Dependencies: FR 6
+Dependencies: FR6
+
+#### 3.1.17 Functional Requirement 17
+ID: FR17\
+Title: Private Chat Between Friends\
+Description: A user can choose to invite one of their friends to chat with them privately. This would be similar to Facebook private chat, or discord chat.\
+Rationale: To encourage interaction between friends.\
+Dependencies: FR4
+
+#### 3.1.18 Functional Requirement 18
+ID: FR18\
+Title: Message Board Organization\
+Description: Movies and movie sub-genres will get their own distinguished discussion boards. There may also be other message boards such as an off-topic discussion board.\
+Rationale: To provide dedicated areas to discuss specific movie topics\
+Dependencies: FR2, FR7, FR8, FR9
 
 ### 3.2 Tools and Languages
 
@@ -232,7 +246,7 @@ Dependencies: FR 6
 ## 4. Diagrams
 ### 4.1 Use Case Diagram
 
-![UML Use Case](https://i.imgur.com/FP17h7M.png)
+![UML Use Case](https://i.imgur.com/zvQMfTU.png)
 
 ### 4.2 Wireframe
 
